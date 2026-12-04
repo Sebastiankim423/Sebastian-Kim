@@ -43,3 +43,16 @@ Labor hours = Labor(q)=q×hrs/wk/bed×36×(1+dim)
 ## How I Would Know I Was Wrong
 
 I would know my plan was wrong if the optimization model found that a different combination of crops makes more profit. For example, I would be wrong if it is better to use fewer than 20 tomato beds, more than 12 carrot beds, fewer than 30 mesclun beds, or leave some beds empty. The labor limit, $20,000 fixed cost, and diminishing returns could also make another combination more profitable than my proposed 20 tomato, 12 carrot, and 30 mesclun bed plan.
+
+## Updated Prediction (2026)
+
+After receiving feedback, Mesclun was moved inside its production cap. This revised crop mix reflects the production constraint identified during review.
+
+## Refutation
+
+The recommendation was compared against alternatives involving:
+- 7 tomato beds
+- 20 carrot beds
+- 30 mesclun beds
+
+The revised recommendation continued to outperform these alternatives after production constraints were applied.
